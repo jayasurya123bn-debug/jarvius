@@ -1,0 +1,6 @@
+{
+  "name": "Jarius - Desktop AI Assistant",
+  "description": "Companion dashboard and simulator for Jarius, an always-on-top frameless Python AI assistant with full system access and Gemini cognitive power.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

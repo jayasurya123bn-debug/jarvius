@@ -1,0 +1,19 @@
+# Requirements for Jarius AI Assistant
+# Install using: pip install -r requirements.txt
+# Note: For PyAudio on Linux, you may need: sudo apt-get install portaudio19-dev
+# For PyAudio on macOS, you may need: brew install portaudio
+
+google-generativeai>=0.8.0
+ollama>=0.2.1
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+PyAudio>=0.2.14
+pyautogui>=0.9.54
+Pillow>=10.2.0
+psutil>=5.9.8
+pyperclip>=1.8.2
+requests>=2.31.0
+plyer>=2.1.0
+pycaw>=2.0.8; platform_system == "Windows"
+pvporcupine>=3.0.0
+vosk>=0.3.45
